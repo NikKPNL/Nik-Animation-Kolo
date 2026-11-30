@@ -1,0 +1,63 @@
+.animation_circle {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  border-radius: 50%;
+  position: relative;
+  left: 0;
+  animation-name: green-circle;
+  animation-duration: 3s;
+}
+@keyframes green-circle {
+  from { left: 0; }
+  to { left: 500px; }
+}
+.animation_circle {
+
+width: 100px;
+
+height: 100px;
+
+background-color: green;
+
+border-radius: 50%;
+
+position: relative;
+
+left: 0;
+animation-name : green-circle;
+animation-duration: 35;
+animation-timing-function: ease-in-out;
+animation-iteration-count: 2 ;
+animation-direction: alternate-reverse;
+.animation_circle {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  border-radius: 50%;
+  position: relative;
+  left: 0;
+  animation-name: green-circle;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: 2;
+  animation-direction: alternate-reverse;
+  animation-delay: 0s;
+}
+
+.animation_block:hover .animation_circle {
+  animation-play-state: paused;
+}
+
+@keyframes green-circle {
+  0% {
+    left: 0;
+  }
+  50% {
+    border-radius: 0%;
+    background-color: yellow;
+  }
+  100% {
+    left: 500px;
+  }
+}
